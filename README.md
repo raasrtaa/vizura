@@ -23,8 +23,7 @@ Next.js (App Router), React, TypeScript, Tailwind CSS, Supabase, Recharts, Lucid
 ## Menjalankan secara lokal
 
 ```bash
-git clone <url-repo-anda>
-cd <nama-folder>
+git clone https://github.com/raasrtaa/vizura.git
 npm install
 ```
 
