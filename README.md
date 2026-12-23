@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vizura: Dashboard Bisnis Toko Kecantikan
 
-## Getting Started
+Dashboard admin untuk memantau pesanan, arus kas, produk, stok, dan pelanggan.
 
-First, run the development server:
+![Dashboard](docs/dashboard.png)
+
+## Fitur
+
+- **Dashboard:** ringkasan pesanan, nilai penjualan, arus kas, pesanan terbaru, dan stok menipis.
+- **Manajemen pesanan:** pencarian, filter wilayah dan status, urut tanggal, dan detail pesanan.
+- **Buku kas:** pemasukan, pengeluaran, grafik per bulan atau tahun, export CSV, dan cetak bukti transaksi.
+- **Analitik penjualan:** tren penjualan, status pesanan, produk teratas, dan export CSV.
+- **Segmentasi pelanggan:** pengelompokan sederhana berdasarkan recency dan total belanja.
+- **Inventaris:** peringatan stok menipis dan formulir purchase order.
+- **Produk:** tambah, ubah, hapus, cari, dan filter.
+- **Kupon:** tambah, ubah, dan hapus kupon yang tersimpan di database.
+- **Asisten chat:** menjawab pertanyaan tentang data dengan pencocokan kata kunci (bukan model AI).
+
+## Teknologi
+
+Next.js (App Router), React, TypeScript, Tailwind CSS, Supabase, Recharts, Lucide Icons.
+
+## Menjalankan secara lokal
+
+```bash
+git clone <url-repo-anda>
+cd <nama-folder>
+npm install
+```
+
+Buat file `.env.local`:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=isi_url_project
+NEXT_PUBLIC_SUPABASE_ANON_KEY=isi_anon_key
+```
+
+Siapkan tabel `products`, `orders`, `transactions`, dan `coupons` di Supabase, lalu:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Keterbatasan
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Data yang dipakai adalah data contoh.
+- Belum ada login maupun pembatasan hak akses.
+- Penolakan pesanan, purchase order, role, dan pengaturan toko belum tersimpan permanen.
 
-## Learn More
+## Rencana pengembangan
 
-To learn more about Next.js, take a look at the following resources:
+- Autentikasi dan Row Level Security berbasis role.
+- Transaksi otomatis dibuat saat pesanan selesai.
+- Item pesanan per produk, agar analitik produk dihitung dari pesanan.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Pembuat
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Rahma Sarita Nasution, [GitHub](https://github.com/raasrtaa), [LinkedIn](www.linkedin.com/in/raasrtaa)
